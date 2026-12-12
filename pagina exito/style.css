@@ -1,0 +1,685 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.encabezado {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: linear-gradient(90deg, #990000 0%, #d40500 35%, #b80000 100%);
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    height: 185px;
+    position: relative;
+    overflow: hidden;
+    padding-left: 35px;
+}
+.encabezado .texto {
+    font-size: 1.45rem;
+    font-weight: 300;
+    line-height: 1.25;
+    z-index: 2;
+}
+.encabezado .formas {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    z-index: 2;
+}
+.encabezado .formas .folleto {
+    width: 118px;
+    height: 146px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+    color: #e30613;
+    font-size: 0.76rem;
+    font-weight: 900;
+    line-height: 1.05;
+    padding: 8px 4px 6px;
+    z-index: 1;
+}
+.encabezado .formas .folleto::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: #ffea00;
+    border-radius: 8px;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.28);
+    z-index: -1;
+}
+
+.encabezado .formas .folleto:not(:last-child) span {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 106px;
+    height: 102px;
+    font-size: 1.08rem;
+    font-weight: 900;
+    color: yellow;
+    padding-top: 4px;
+    z-index: 2;
+}
+.encabezado .formas .folleto:not(:last-child) span::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    z-index: -1;
+    background-image: url("estrella-roja.jpg");
+}
+.encabezado .formas .folleto:last-child {
+    justify-content: center;
+    padding: 6px;
+    font-size: 0;
+}
+.encabezado .formas .folleto:last-child::after {
+    content: "";
+    position: absolute;
+    width: 112px;
+    height: 112px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    z-index: 0;
+    background-image: url("estrella-roja.jpg");
+}
+.encabezado .formas .folleto:last-child span {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    justify-content: flex-start;
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    border: 3px solid #ffffff;
+    box-shadow: 0 0 0 3px #e30613;
+    background: linear-gradient(
+        to bottom,
+        #38b6e8 0%,
+        #38b6e8 52%,
+        #1e1e1e 52%,
+        #1e1e1e 100%
+    );
+    color: #ffffff;
+    font-size: 0.72rem;
+    font-weight: 900;
+    line-height: 1;
+    padding-bottom: 8px;
+}
+.encabezado .formas .folleto:last-child span::after {
+    content: "plata y";
+    color: #111111;
+    font-size: 0.72rem;
+    font-weight: 900;
+    line-height: 1;
+    margin-bottom: 9px;
+}
+.encabezado .logo-exito {
+    position: absolute;
+    right: 0;
+    top: -15px;
+    width: 255px;
+    height: 215px;
+    background-color: #ffea00;
+    border-top-left-radius: 110px 95px;
+    border-bottom-left-radius: 110px 95px;
+    border-left: 6px solid #ffffff;
+    z-index: 1;
+}
+.encabezado h1,
+.encabezado small {
+    position: relative;
+    z-index: 2;
+    color: #111111;
+    width: 230px;
+    text-align: center;
+}
+.encabezado h1 {
+    font-size: 3.2rem;
+    font-weight: 900;
+    letter-spacing: -2px;
+    line-height: 1;
+    margin-bottom: 14px;
+}
+.encabezado small {
+    position: absolute;
+    right: 15px;
+    bottom: 38px;
+    font-size: 1.1rem;
+    font-style: italic;
+    font-family: Georgia, "Times New Roman", serif;
+}
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.sr {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 30px;
+    justify-content: flex-start;
+    align-items: flex-start;
+    width: 100%;
+    box-sizing: border-box;
+}
+.card {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    padding: 10px;
+    border-right: 3px solid red;
+   
+    box-sizing: border-box;
+    
+    border-top:3px solid red;
+}
+.comida {
+  display: inline-block;
+  height: 30px;
+  line-height: 30px;
+  font-size: 20px;
+  padding: 0 16px 0 6px;
+  background-color: red;
+  color: white;
+  margin-bottom: 4px;
+  vertical-align: top;
+  clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 50%, calc(100% - 12px) 100%, 0 100%);
+}
+.balon {
+    line-height: 1.5;
+    
+}
+.precio {
+  display: inline-block;
+  height: 30px;
+  line-height: 30px;
+  font-size: 20px;
+  padding: 0 8px 0 18px;
+  background-color: yellow;
+  color: black;
+  margin-left: -12px;
+  margin-bottom: 4px;
+  vertical-align: top;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%, 12px 50%);
+}
+.descuento {
+    background-color: aqua;
+}
+.descuento2 {
+    background-color: black;
+    color: white;
+}
+.descuento3 {
+    background-color: yellow;
+}
+.titulo h1 {
+  font-family: Arial, Helvetica, sans-serif; 
+  font-size: 38px;
+  line-height: 0.95; 
+  margin: 0;
+  text-transform: lowercase; 
+}
+.titulo h1 b {
+  font-weight: 900; 
+  color: #111111;
+  letter-spacing: -1px; 
+}
+.titulo h1 .mercado {
+  font-weight: 300; 
+  color: #444444;
+  font-size: 36px; 
+}
+div:has(> .descuento3),
+.fila-pyp {
+  display: inline-grid;
+  grid-template-columns: auto minmax(max-content, 1fr);
+  grid-template-rows: 22px 22px; 
+  align-items: stretch;
+  line-height: 1;
+}
+.descuento-poli {
+  display: none;
+}
+.descuento {
+  grid-column: 1;
+  grid-row: 1;
+  display: flex;
+  align-items: center;
+  height: 22px;
+  min-height: 0;
+  margin: 0;
+  padding: 0 18px 0 6px;
+  background-color: #26c6da;
+  color: #111111;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1;
+  white-space: nowrap;
+  clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 100%, 0 100%);
+}
+.descuento2 {
+  grid-column: 1;
+  grid-row: 2;
+  display: flex;
+  align-items: center;
+  height: 22px;
+  min-height: 0;
+  margin: 0;
+  padding: 0 18px 0 6px;
+  background-color: #000000;
+  color: #ffffff;
+  font-size: 14px;
+  line-height: 1;
+  white-space: nowrap;
+  text-transform: capitalize;
+  clip-path: polygon(0 0, 100% 0, calc(100% - 12px) 100%, 0 100%);
+}
+.descuento2 b {
+  line-height: 1;
+}
+.descuento3 {
+  grid-column: 2;
+  grid-row: 1 / 3;
+  display: inline-flex;
+  align-items: center;
+  height: 44px;
+  min-height: 0;
+  margin: 0 0 0 -12px;
+  padding: 0 12px 0 20px;
+  background-color: #ffeb00;
+  color: #111111;
+  font-size: 16px;
+  line-height: 1;
+  white-space: nowrap;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%, 12px 50%);
+}
+.descuento3 strong {
+  white-space: nowrap;
+  line-height: 1;
+}
+.titulo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  box-sizing: border-box;
+}
+.titulo {
+  display: flex;
+  align-items: flex-end; 
+  justify-content: space-between;
+  width: 100%;
+  margin-top: 12px;
+  box-sizing: border-box;
+}
+.titulo h1 {
+  margin: 0;
+  flex-shrink: 0;
+  line-height: 1.25;
+}
+.titulo > .mercado {
+  position: relative;
+  display: inline-block;
+  margin-top: 6px;
+  margin-left: auto;
+  margin-right: 28px;
+  margin-bottom: 6px;
+  padding: 12px 44px;
+  background-color: #f36b1c;
+  color: #ffee00;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 52px;
+  font-weight: 500;
+  line-height: 1;
+  text-transform: lowercase;
+  border-radius: 8px;
+  transform: rotate(0deg);
+  z-index: 1;
+  display: inline-block;
+}
+.titulo > .mercado::before {
+  content: "";
+  position: absolute;
+  inset: -5px -8px;
+  border: 3px solid #1a1a1a;
+  border-radius: 18px;
+  transform: rotate(-7deg);
+  pointer-events: none;
+}
+.titulo > .mercado::after {
+  content: "";
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: transparent;
+  top: -12px;
+  left: -20px;
+  box-shadow:
+    0 0 0 2px #f36b1c,
+    12px 6px 0 2px #f36b1c,
+    calc(100% + 34px) calc(100% + 22px) 0 2px #f36b1c,
+    calc(100% + 24px) calc(100% + 34px) 0 2px #f36b1c;
+  pointer-events: none;
+}
+.combina {
+  width: 268px;
+  min-height: 510px; 
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  border: 3px solid #e62415;
+  border-radius: 26px;
+  overflow: hidden;
+  background-color: #fff8cb;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #111111;
+  box-sizing: border-box;
+  padding-bottom: 12px;
+  transform: translateX(40px);
+  gap: 0px;
+}
+.titulo-combina {
+  margin: 0;
+  padding: 5px 10px;
+  background-color: #e62415;
+  color: #ffffff;
+  font-size: 28px;
+  font-weight: 900;
+  line-height: 1;
+  text-align: center;
+  letter-spacing: -0.5px;
+}
+.subtitulo-combina {
+  margin: 0;
+  padding: 4px 8px 2px;
+  font-size: 16px;
+  font-weight: 900;
+  line-height: 1.05;
+  text-align: center;
+  color: #111111;
+  -webkit-text-stroke: 0.6px #ffffff;
+  paint-order: stroke fill;
+  padding-top: 2px;
+  padding-bottom: 4px;
+}
+.combina-cuerpo {
+  display: grid;
+  grid-template-columns: 1fr 122px;
+  align-items: start;
+  gap: 6px;
+  padding: 0 6px 6px 10px;
+  margin-top: auto;
+}
+.combina-info {
+  margin: 0;
+  font-size: 11px;
+  line-height: 1.25;
+}
+.combina-imgs {
+  position: relative;
+  height: 98px;
+}
+.combina-imgs img {
+  position: absolute;
+  width: 76px;
+  height: auto;
+  border: none;
+  border-radius: 0;
+  background: transparent;
+}
+.combina-imgs img:first-child {
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+.combina-imgs img:last-child {
+  top: 26px;
+  right: 4px;
+  z-index: 2;
+  top: 20px;
+}
+.combina .balon {
+  padding-left: 10px;
+  padding-right: 10px;
+}
+.palmitos-de-mar {
+    position: relative;
+    width: 240px; 
+    margin-bottom: 15px; 
+}
+.palmitos-de-mar img:first-child {
+    width: 100%;
+    height: auto;
+    border-radius: 12px; 
+    display: block;
+}
+.palmitos-de-mar img:last-child {
+    position: absolute;
+    width: 95px;        
+    bottom: -25px;      
+    right: -10px;       
+    transform: rotate(10deg); 
+    z-index: 2;
+    right: 15px;
+}
+.fila-superior{
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-start;
+  margin-top: -500px;
+}
+.columna-izquierda{
+  display: flex;
+  justify-content: flex-end;
+ justify-content: flex-start;
+  width: 250px;
+}
+.hola{
+ display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+    gap: 20px;
+    width: 100%;
+    margin-top: -575px;  
+}
+.hola2{
+ display: flex;
+  justify-content: flex-end;
+ justify-content: flex-start;
+  width: 300px;
+}
+.bagre-card {
+  transform: translateX(25px);
+}
+.combina .fila-pyp {
+  margin-right: 6px;
+}
+.combina .descuento3 {
+  font-size: 14px;
+  padding: 0 10px 0 18px;
+}
+.zona-destacada {
+  position: relative;
+  width: 100%;
+}
+.tarjeta-principal {
+  position: relative;
+  width: 430px;
+  height: 490px;
+  font-family: Arial, Helvetica, sans-serif;
+  margin-top: 10px;
+}
+.imagen-baguettina {
+  width: 340px;
+  height: 340px;
+  border-radius: 50%;
+  border: 6px solid #ffea00;
+  overflow: hidden;
+  background-color: #ffffff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+.imagen-baguettina img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.tarjeta-principal h3 {
+  position: absolute;
+  top: 12px;
+  right: 10px;
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+  color: #111111;
+  text-align: right;
+}
+.tarjeta-principal .precio-normal {
+  position: absolute;
+  top: 32px;
+  right: 10px;
+  margin: 0;
+  font-size: 14px;
+  font-weight: 700;
+  color: #111111;
+  text-align: right;
+}
+.lista-precios {
+  position: absolute;
+  bottom: 10px;
+  right: 0;
+  width: 310px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  z-index: 3;
+}
+.lista-precios li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  color: #ffffff;
+}
+.lista-precios .fila-1,
+.lista-precios .fila-2,
+.lista-precios .fila-3 {
+  background-color: #e30613;
+  height: 48px;
+  padding: 0 12px 0 22px;
+  clip-path: polygon(16px 0, 100% 0, 100% 100%, 16px 100%, 0 50%);
+}
+.lista-precios li span:first-of-type {
+  font-size: 11px;
+  line-height: 1.05;
+  text-align: center;
+  font-weight: 700;
+}
+.lista-precios li b {
+  font-size: 22px;
+  font-weight: 900;
+  letter-spacing: -0.5px;
+}
+.estrella-lista {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  background-color: #ffea00;
+  color: #e30613;
+  font-size: 14px;
+  font-weight: 900;
+  clip-path: polygon(
+    50% 0%, 63% 32%, 98% 35%, 71% 57%, 79% 91%,
+    50% 72%, 21% 91%, 29% 57%, 2% 35%, 37% 32%
+  );
+  flex-shrink: 0;
+}
+.estrella-roja {
+  position: fixed;
+  display: none;
+}
+.tarjeta-principal .fila-1 .estrella-roja {
+  display: block;
+  position: absolute;
+  left: -135px;
+  bottom: -155px;
+  width: 175px;
+  height: 175px;
+  background: linear-gradient(135deg, #ff2a2a 0%, #c40000 100%);
+  clip-path: polygon(
+    50% 0%, 63% 32%, 98% 35%, 71% 57%, 79% 91%,
+    50% 72%, 21% 91%, 29% 57%, 2% 35%, 37% 32%
+  );
+  transform: rotate(-12deg);
+  z-index: 4;
+  pointer-events: none;
+}
+.lista-precios .fila-4 {
+  background-color: #ffea00;
+  color: #111111;
+  height: 44px;
+  padding: 0 12px 0 0;
+  justify-content: flex-start;
+  gap: 10px;
+}
+.lista-precios .fila-4 > span {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 82px;
+  height: 100%;
+  font-size: 13px;
+  line-height: 1.1;
+  text-align: left;
+  padding-left: 8px;
+  background: linear-gradient(
+    to bottom,
+    #26c6da 0%,
+    #26c6da 50%,
+    #000000 50%,
+    #000000 100%
+  );
+  color: #111111;
+  clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 50%, calc(100% - 12px) 100%, 0 100%);
+}
+.lista-precios .fila-4 > span b {
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 900;
+}
+.lista-precios .fila-4 > b {
+  font-size: 17px;
+  font-weight: 900;
+  white-space: nowrap;
+}
+.estrella-lista {
+  width: 64px;
+  height: 64px;
+  font-size: 16px;
+}
+.lista-precios .fila-1 .estrella-lista {
+  transform: translate(-14px);
+}
+.mercado{
+  position: relative;
+  top: -15px;
+}
