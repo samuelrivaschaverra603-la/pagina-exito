@@ -1,6 +1,6 @@
 Pagina de Exito
 
-¿Que hace?
+Descripcion
 
 Es una pagina web sencilla creada como practica HTML y CSS. Muestra informacion basica y estructura de ua  pagina basica.
 
